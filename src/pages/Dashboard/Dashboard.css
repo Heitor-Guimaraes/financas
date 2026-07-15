@@ -1,0 +1,189 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+  overflow-y: auto;
+}
+
+.dashboard-content {
+  padding: var(--space-6) var(--space-8);
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.summary-card h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+}
+
+.summary-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: var(--space-6);
+}
+
+.bg-primary {
+  background-color: var(--color-primary) !important;
+}
+
+.text-white {
+  color: white !important;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.8;
+  font-size: 0.875rem;
+}
+
+.summary-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.small-card {
+  padding: var(--space-4) !important;
+  flex: 1;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trend {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.trend.positive { color: var(--color-success); }
+.trend.negative { color: var(--color-danger); }
+
+.small-card .summary-value {
+  font-size: 1.5rem;
+  margin-bottom: 0;
+}
+
+/* Charts */
+.charts-area {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-6);
+}
+
+.chart-header h3 {
+  font-size: 1.125rem;
+}
+
+.text-btn {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Mocks */
+.chart-placeholder {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.pie-chart-mock {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #3b82f6 0% 40%,
+    #10b981 40% 70%,
+    #f59e0b 70% 100%
+  );
+  position: relative;
+}
+
+.pie-chart-mock::after {
+  content: "Total Assets";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  background-color: var(--color-card-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.legend {
+  flex: 1;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.bar-chart-mock {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-4);
+  height: 200px;
+  padding-bottom: var(--space-6);
+}
+
+.bar-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+.bar {
+  width: 100%;
+  max-width: 60px;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+
+.bar-group span {
+  margin-top: var(--space-2);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
